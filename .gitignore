@@ -2,3 +2,5 @@
 src/__pycache__/
 .git/
 .gitattributes/
+grid_search.py
+output_grid_search/
