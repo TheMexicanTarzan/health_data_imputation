@@ -1,0 +1,400 @@
+  naive_mice (cluster-unaware) ...
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+  sigma=0.1: 7 levels -> 7 distinct partitions [[4], [5], [6], [7], [8], [9], [10]]
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [4] done (148s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [5] done (294s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [6] done (447s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [7] done (603s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [8] done (758s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [9] done (910s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [10] done (1071s)
+  sigma=0.1 done in 1236s
+  naive_mice (cluster-unaware) ...
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+  sigma=0.2: 7 levels -> 7 distinct partitions [[4], [5], [6], [7], [8], [9], [10]]
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [4] done (177s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [5] done (346s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [6] done (526s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [7] done (703s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [8] done (879s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [9] done (1063s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [10] done (1234s)
+  sigma=0.2 done in 1428s
+  naive_mice (cluster-unaware) ...
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+  sigma=0.3: 7 levels -> 7 distinct partitions [[4], [5], [6], [7], [8], [9], [10]]
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [4] done (222s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [5] done (411s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [6] done (601s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [7] done (783s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [8] done (969s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [9] done (1155s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [10] done (1476s)
+  sigma=0.3 done in 1691s
+  naive_mice (cluster-unaware) ...
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+  sigma=0.4: 7 levels -> 7 distinct partitions [[4], [5], [6], [7], [8], [9], [10]]
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [4] done (191s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [5] done (482s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [6] done (805s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [7] done (1095s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [8] done (1362s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [9] done (1566s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [10] done (1803s)
+  sigma=0.4 done in 2072s
+  naive_mice (cluster-unaware) ...
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+  sigma=0.5: 7 levels -> 7 distinct partitions [[4], [5], [6], [7], [8], [9], [10]]
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [4] done (194s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [5] done (397s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [6] done (577s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [7] done (756s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [8] done (931s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [9] done (1121s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [10] done (1298s)
+  sigma=0.5 done in 1521s
+  naive_mice (cluster-unaware) ...
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+  sigma=0.6: 7 levels -> 7 distinct partitions [[4], [5], [6], [7], [8], [9], [10]]
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [4] done (174s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [5] done (360s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [6] done (553s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [7] done (747s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [8] done (965s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [9] done (1173s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [10] done (1378s)
+  sigma=0.6 done in 1577s
+  naive_mice (cluster-unaware) ...
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+  sigma=0.7: 7 levels -> 7 distinct partitions [[4], [5], [6], [7], [8], [9], [10]]
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [4] done (188s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [5] done (374s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [6] done (567s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [7] done (757s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [8] done (946s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [9] done (1132s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [10] done (1320s)
+  sigma=0.7 done in 1532s
+  naive_mice (cluster-unaware) ...
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+  sigma=0.8: 7 levels -> 7 distinct partitions [[4], [5], [6], [7], [8], [9], [10]]
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [4] done (188s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [5] done (375s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [6] done (562s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [7] done (749s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [8] done (939s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [9] done (1086s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [10] done (1238s)
+  sigma=0.8 done in 1448s
+  naive_mice (cluster-unaware) ...
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+  sigma=0.9: 7 levels -> 7 distinct partitions [[4], [5], [6], [7], [8], [9], [10]]
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [4] done (142s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [5] done (287s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [6] done (428s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [7] done (577s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [8] done (717s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [9] done (861s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [10] done (1005s)
+  sigma=0.9 done in 1171s
+  naive_mice (cluster-unaware) ...
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+  sigma=1.0: 7 levels -> 7 distinct partitions [[4], [5], [6], [7], [8], [9], [10]]
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [4] done (140s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [5] done (281s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [6] done (423s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [7] done (564s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [8] done (703s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [9] done (844s)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+    LG-MICE for levels [10] done (984s)
+  sigma=1.0 done in 1141s

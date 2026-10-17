@@ -1,0 +1,4 @@
+  twi dataset_1 bernoulli seed 0 (376s)
+  twi dataset_1 gap seed 0 (222s)
+  twi dataset_2 bernoulli seed 0 (708s)
+  twi dataset_2 gap seed 0 (591s)

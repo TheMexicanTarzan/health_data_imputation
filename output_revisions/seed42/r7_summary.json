@@ -1,0 +1,83 @@
+{
+ "window_days": [
+  182,
+  364
+ ],
+ "n_participants": {
+  "RT-CGM": 223,
+  "Control": 211
+ },
+ "observed_share_in_span": {
+  "RT-CGM": 0.44116087063263787,
+  "Control": 0.4930411083461693
+ },
+ "missing_share_median": {
+  "RT-CGM": 0.5750398892712278,
+  "Control": 0.5174102510894376
+ },
+ "episodes": {
+  "RT-CGM": 775091,
+  "Control": 712391
+ },
+ "episodes_single_reading_pct": {
+  "RT-CGM": 92.02338822151206,
+  "Control": 90.2629314519695
+ },
+ "missing_time_in_episodes_ge_1h_pct": {
+  "RT-CGM": 84.89050301813677,
+  "Control": 82.5019530332848
+ },
+ "B": 1000,
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "masked_share_of_observed": {
+  "42": {
+   "RT-CGM": 0.558925820296264,
+   "Control": 0.4953123641461383
+  },
+  "43": {
+   "RT-CGM": 0.5663375993958331,
+   "Control": 0.4863149832770146
+  },
+  "44": {
+   "RT-CGM": 0.5450924433281839,
+   "Control": 0.5096981104826498
+  }
+ },
+ "coverage": {
+  "42": {
+   "unfilled_masked_cells": {
+    "linear_interp": 0,
+    "residual_only": 0,
+    "residual_only_7d": 925491,
+    "pooled": 925491
+   },
+   "masked_cells": 4997856,
+   "common_support_masked_cells": 4072365
+  },
+  "43": {
+   "unfilled_masked_cells": {
+    "linear_interp": 0,
+    "residual_only": 0,
+    "residual_only_7d": 907550,
+    "pooled": 907550
+   },
+   "masked_cells": 4990194,
+   "common_support_masked_cells": 4082644
+  },
+  "44": {
+   "unfilled_masked_cells": {
+    "linear_interp": 0,
+    "residual_only": 0,
+    "residual_only_7d": 862747,
+    "pooled": 862747
+   },
+   "masked_cells": 5000723,
+   "common_support_masked_cells": 4137976
+  }
+ },
+ "runtime_s": 2172.9
+}

@@ -1,0 +1,9 @@
+cohort,masking,method,in-sample,out-of-fold (5-fold),out-of-fold - in-sample
+Dataset 1,bernoulli,personalized reconstruction,"4.750 [4.475, 5.048]","4.751 [4.476, 5.051]","0.001 [-0.003, 0.005]"
+Dataset 1,bernoulli,pooled MICE,"4.749 [4.471, 5.046]","4.750 [4.476, 5.048]","0.000 [-0.006, 0.008]"
+Dataset 1,gap,personalized reconstruction,"57.236 [52.736, 61.690]","57.234 [52.735, 61.706]","-0.002 [-0.034, 0.032]"
+Dataset 1,gap,pooled MICE,"58.065 [53.280, 62.861]","58.188 [53.672, 62.752]","0.123 [-0.243, 0.467]"
+Dataset 2,bernoulli,personalized reconstruction,"5.128 [4.863, 5.425]","5.125 [4.863, 5.421]","-0.003 [-0.006, 0.001]"
+Dataset 2,bernoulli,pooled MICE,"5.118 [4.853, 5.412]","5.111 [4.850, 5.401]","-0.007 [-0.025, 0.005]"
+Dataset 2,gap,personalized reconstruction,"39.486 [37.426, 41.556]","39.468 [37.409, 41.536]","-0.019 [-0.040, 0.000]"
+Dataset 2,gap,pooled MICE,"39.692 [37.647, 41.761]","39.792 [37.797, 41.871]","0.099 [-0.042, 0.237]"

@@ -1,0 +1,12 @@
+contrast,mean (SD) over seeds,seeds below 0
+covariate_mice - residual_only,+0.289 (0.493),3/10
+hard_cluster - residual_only,+0.756 (0.519),1/10
+linear_interp - residual_only,+7.054 (2.036),0/10
+pooled - residual_only,+0.325 (0.447),2/10
+residual_hard_cluster - residual_only,+0.047 (0.052),1/10
+residual_soft_moe - residual_only,+0.043 (0.049),2/10
+soft_moe - residual_only,+0.704 (0.513),1/10
+MICE step: hard - none,+0.432 (0.297),1/10
+MICE step: soft - none,+0.379 (0.294),2/10
+residual pipeline: hard - none,+0.047 (0.052),1/10
+residual pipeline: soft - none,+0.043 (0.049),2/10

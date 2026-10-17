@@ -1,0 +1,22 @@
+{
+ "dataset": "dataset_2",
+ "unit": "week",
+ "threshold": 0.95,
+ "n_units": 750,
+ "n_participants": 125,
+ "units_per_participant_median": 3.0,
+ "n_participants_in_cohort": 443,
+ "n_days_in_cohort": 85805,
+ "empirical_pool_size": 52760,
+ "empirical_pool_median_h": 3.3333333333333335,
+ "episodes_ge_1h_total": 54132,
+ "episodes_ge_1h_excluded_too_long": 1372,
+ "n_rounds": 2,
+ "n_draws": 20,
+ "seed": 0,
+ "units_used": 207,
+ "participants_used": 125,
+ "unit_conditions_not_routing_eligible": 0,
+ "unit_conditions_total": 828,
+ "runtime_s": 726.3
+}

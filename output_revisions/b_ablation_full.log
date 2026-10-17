@@ -1,0 +1,31 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791832902.327983  140404 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791832907.130056  140404 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+C:\Users\pelon\Desktop\Papers\health_data_imputation\src\residual_imputation.py:577: RuntimeWarning: Mean of empty slice
+  daily_level = np.nanmean(np.where(obs, deseasonalized, np.nan), axis=2)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\src\residual_imputation.py:181: RuntimeWarning: Mean of empty slice
+  v = np.nanmean(block, axis=0)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\src\residual_imputation.py:577: RuntimeWarning: Mean of empty slice
+  daily_level = np.nanmean(np.where(obs, deseasonalized, np.nan), axis=2)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\src\residual_imputation.py:181: RuntimeWarning: Mean of empty slice
+  v = np.nanmean(block, axis=0)
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\impute\_iterative.py:867: ConvergenceWarning: [IterativeImputer] Early stopping criterion not reached.
+  warnings.warn(
+      scheme                                    variant       rmse  cells
+0  bernoulli     gated MICE on two-anchor seed (pooled)   4.676429  60284
+1  bernoulli            surface + nearest-distance seed   5.179851  60284
+2  bernoulli  surface + two-anchor seed (residual_only)   4.663846  60284
+3  bernoulli      ungated MICE on nearest-distance seed  36.284827  60258
+4  bernoulli            ungated MICE on two-anchor seed  36.459198  60258
+5        gap     gated MICE on two-anchor seed (pooled)  55.843692  57207
+6        gap            surface + nearest-distance seed  57.137444  57207
+7        gap  surface + two-anchor seed (residual_only)  56.206691  57207
+8        gap      ungated MICE on nearest-distance seed  65.826967  57202
+9        gap            ungated MICE on two-anchor seed  65.566870  57202

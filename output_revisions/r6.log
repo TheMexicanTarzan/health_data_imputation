@@ -1,0 +1,166 @@
+  dataset_1 day round 1/7 [1 h] n=166/167  (93s)
+  dataset_1 day round 1/7 [2 h] n=166/167  (171s)
+  dataset_1 day round 1/7 [4 h] n=166/167  (251s)
+  dataset_1 day round 1/7 [8 h] n=164/167  (331s)
+  dataset_1 day round 1/7 [16 h] n=162/167  (405s)
+  dataset_1 day round 1/7 [empirical] n=165/167  (483s)
+  dataset_1 day round 2/7 [1 h] n=150/150  (561s)
+  dataset_1 day round 2/7 [2 h] n=150/150  (640s)
+  dataset_1 day round 2/7 [4 h] n=150/150  (719s)
+  dataset_1 day round 2/7 [8 h] n=150/150  (797s)
+  dataset_1 day round 2/7 [16 h] n=149/150  (875s)
+  dataset_1 day round 2/7 [empirical] n=150/150  (953s)
+  dataset_1 day round 3/7 [1 h] n=140/140  (1031s)
+  dataset_1 day round 3/7 [2 h] n=140/140  (1109s)
+  dataset_1 day round 3/7 [4 h] n=140/140  (1187s)
+  dataset_1 day round 3/7 [8 h] n=140/140  (1266s)
+  dataset_1 day round 3/7 [16 h] n=140/140  (1341s)
+  dataset_1 day round 3/7 [empirical] n=140/140  (1419s)
+  dataset_1 day round 4/7 [1 h] n=132/133  (1499s)
+  dataset_1 day round 4/7 [2 h] n=132/133  (1578s)
+  dataset_1 day round 4/7 [4 h] n=132/133  (1655s)
+  dataset_1 day round 4/7 [8 h] n=132/133  (1734s)
+  dataset_1 day round 4/7 [16 h] n=132/133  (1808s)
+  dataset_1 day round 4/7 [empirical] n=132/133  (1886s)
+  dataset_1 day round 5/7 [1 h] n=114/114  (1973s)
+  dataset_1 day round 5/7 [2 h] n=114/114  (2053s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_1 day round 5/7 [4 h] n=114/114  (2136s)
+  dataset_1 day round 5/7 [8 h] n=114/114  (2214s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_1 day round 5/7 [16 h] n=114/114  (2290s)
+  dataset_1 day round 5/7 [empirical] n=114/114  (2368s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_1 day round 6/7 [1 h] n=94/94  (2447s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_1 day round 6/7 [2 h] n=94/94  (2526s)
+  dataset_1 day round 6/7 [4 h] n=94/94  (2604s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_1 day round 6/7 [8 h] n=94/94  (2686s)
+  dataset_1 day round 6/7 [16 h] n=93/94  (2762s)
+  dataset_1 day round 6/7 [empirical] n=94/94  (2840s)
+  dataset_1 day round 7/7 [1 h] n=87/87  (2918s)
+  dataset_1 day round 7/7 [2 h] n=87/87  (2996s)
+  dataset_1 day round 7/7 [4 h] n=87/87  (3074s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_1 day round 7/7 [8 h] n=87/87  (3154s)
+  dataset_1 day round 7/7 [16 h] n=87/87  (3230s)
+  dataset_1 day round 7/7 [empirical] n=87/87  (3315s)
+{'dataset': 'dataset_1', 'unit': 'day', 'threshold': 0.95, 'n_units': 1095, 'n_participants': 167, 'units_per_participant_median': 7.0, 'n_participants_in_cohort': 200, 'n_days_in_cohort': 2964, 'empirical_pool_size': 2089, 'empirical_pool_median_h': 2.5, 'episodes_ge_1h_total': 2183, 'episodes_ge_1h_excluded_too_long': 94, 'n_rounds': 7, 'n_draws': 20, 'seed': 0, 'units_used': 885, 'participants_used': 167, 'unit_conditions_not_routing_eligible': 21, 'unit_conditions_total': 5310, 'runtime_s': 3319.9}
+  dataset_2 day round 1/7 [1 h] n=311/314  (116s)
+  dataset_2 day round 1/7 [2 h] n=311/314  (204s)
+  dataset_2 day round 1/7 [4 h] n=309/314  (294s)
+  dataset_2 day round 1/7 [8 h] n=305/314  (376s)
+  dataset_2 day round 1/7 [16 h] n=300/314  (454s)
+  dataset_2 day round 1/7 [empirical] n=311/314  (534s)
+  dataset_2 day round 2/7 [1 h] n=297/302  (614s)
+  dataset_2 day round 2/7 [2 h] n=297/302  (694s)
+  dataset_2 day round 2/7 [4 h] n=293/302  (780s)
+  dataset_2 day round 2/7 [8 h] n=285/302  (872s)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\src\glucodensity_preservation.py", line 467, in <module>
+    main()
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\src\glucodensity_preservation.py", line 463, in main
+    print(run_cohort(a.dataset, a.unit, a.rounds, a.draws, a.seed))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\src\glucodensity_preservation.py", line 367, in run_cohort
+    res = run_round(window_true, covariates, target, lengths, u,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\src\glucodensity_preservation.py", line 237, in run_round
+    fitted = impute_all_methods(window_masked, covariates.reindex(window_true.index),
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\src\cgm_imputation_comparison.py", line 1131, in impute_all_methods
+    routing = fit_gmm_routing(routing_features, k=routing_k, random_state=seed)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\src\cgm_imputation_comparison.py", line 314, in fit_gmm_routing
+    Xs, index = _prepare_matrix(routing_features)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\src\clusterability_test.py", line 62, in _prepare_matrix
+    return StandardScaler().fit_transform(arr), index
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\utils\_set_output.py", line 319, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\base.py", line 969, in fit_transform
+    return self.fit(X, **fit_params).transform(X)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\preprocessing\_data.py", line 928, in fit
+    return self.partial_fit(X, y, sample_weight)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\preprocessing\_data.py", line 965, in partial_fit
+    X = validate_data(
+        ^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\utils\validation.py", line 3038, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\utils\validation.py", line 1087, in check_array
+    _assert_all_finite(
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\utils\validation.py", line 137, in _assert_all_finite
+    _assert_all_finite_element_wise(
+  File "C:\Users\pelon\Desktop\Papers\health_data_imputation\.venv\Lib\site-packages\sklearn\utils\validation.py", line 186, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input X contains infinity or a value too large for dtype('float64').
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_1 week round 1/1 [24 h] n=30/30  (102s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_1 week round 1/1 [48 h] n=30/30  (190s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_1 week round 1/1 [72 h] n=30/30  (274s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_1 week round 1/1 [empirical] n=30/30  (352s)
+{'dataset': 'dataset_1', 'unit': 'week', 'threshold': 0.95, 'n_units': 30, 'n_participants': 30, 'units_per_participant_median': 1.0, 'n_participants_in_cohort': 200, 'n_days_in_cohort': 2964, 'empirical_pool_size': 2152, 'empirical_pool_median_h': 2.5, 'episodes_ge_1h_total': 2183, 'episodes_ge_1h_excluded_too_long': 31, 'n_rounds': 2, 'n_draws': 20, 'seed': 0, 'units_used': 30, 'participants_used': 30, 'unit_conditions_not_routing_eligible': 0, 'unit_conditions_total': 120, 'runtime_s': 353.5}
+  dataset_2 week round 1/2 [24 h] n=125/125  (112s)
+  dataset_2 week round 1/2 [48 h] n=125/125  (191s)
+  dataset_2 week round 1/2 [72 h] n=125/125  (273s)
+  dataset_2 week round 1/2 [empirical] n=125/125  (352s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_2 week round 2/2 [24 h] n=82/82  (430s)
+  dataset_2 week round 2/2 [48 h] n=82/82  (509s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_2 week round 2/2 [72 h] n=82/82  (588s)
+  v_sd = np.where(np.isfinite(v_sd), v_sd, np.nanmedian(v_sd[fit]))
+  sigma = np.clip(sigma, max(1e-3, 0.1 * np.nanmedian(sigma[fit])), None)
+  within_slot_var = np.nanmedian(np.where(np.isfinite(sd_own) & fit, sd_own, np.nan)) ** 2
+  dataset_2 week round 2/2 [empirical] n=82/82  (668s)
+{'dataset': 'dataset_2', 'unit': 'week', 'threshold': 0.95, 'n_units': 750, 'n_participants': 125, 'units_per_participant_median': 3.0, 'n_participants_in_cohort': 443, 'n_days_in_cohort': 85805, 'empirical_pool_size': 52760, 'empirical_pool_median_h': 3.3333333333333335, 'episodes_ge_1h_total': 54132, 'episodes_ge_1h_excluded_too_long': 1372, 'n_rounds': 2, 'n_draws': 20, 'seed': 0, 'units_used': 207, 'participants_used': 125, 'unit_conditions_not_routing_eligible': 0, 'unit_conditions_total': 828, 'runtime_s': 673.5}

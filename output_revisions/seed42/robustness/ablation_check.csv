@@ -1,0 +1,11 @@
+scheme,variant,rmse,cells
+bernoulli,gated MICE on two-anchor seed (pooled),4.749302091898853,59900
+bernoulli,surface + nearest-distance seed,5.224116684456078,59900
+bernoulli,surface + two-anchor seed (residual_only),4.750151985777319,59900
+bernoulli,ungated MICE on nearest-distance seed,36.93222847662072,59876
+bernoulli,ungated MICE on two-anchor seed,36.201878037786166,59876
+gap,gated MICE on two-anchor seed (pooled),58.06472681399973,57091
+gap,surface + nearest-distance seed,57.93137404775657,57091
+gap,surface + two-anchor seed (residual_only),57.23643760544682,57091
+gap,ungated MICE on nearest-distance seed,66.37124603415123,57050
+gap,ungated MICE on two-anchor seed,66.47993437378386,57050

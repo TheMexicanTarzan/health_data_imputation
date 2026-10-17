@@ -1,0 +1,20 @@
+{
+ "dataset": "dataset_1",
+ "unit": "day",
+ "threshold": 0.95,
+ "n_units": 1095,
+ "n_participants": 167,
+ "units_per_participant_median": 7.0,
+ "n_participants_in_cohort": 200,
+ "n_days_in_cohort": 2964,
+ "empirical_pool_size": 2089,
+ "empirical_pool_median_h": 2.5,
+ "episodes_ge_1h_total": 2183,
+ "episodes_ge_1h_excluded_too_long": 94,
+ "n_rounds": 7,
+ "n_draws": 20,
+ "seed": 42,
+ "units_used": 885,
+ "participants_used": 167,
+ "runtime_s": 909.5
+}

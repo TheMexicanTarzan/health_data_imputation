@@ -1,0 +1,34 @@
+  train/test dataset_1 bernoulli (425s)
+  train/test dataset_1 gap (387s)
+  train/test dataset_2 bernoulli (409s)
+  train/test dataset_2 gap (405s)
+dataset    scheme     method                             
+dataset_1  bernoulli  covariate_mice (out-of-fold)            4.692158
+                      hard_cluster (out-of-fold)              4.677813
+                      pooled (out-of-fold)                    4.690535
+                      residual_hard_cluster (out-of-fold)     4.668384
+                      residual_only (out-of-fold)             4.666985
+                      residual_soft_moe (out-of-fold)         4.667839
+                      soft_moe (out-of-fold)                  4.677896
+           gap        covariate_mice (out-of-fold)           56.171451
+                      hard_cluster (out-of-fold)             57.195892
+                      pooled (out-of-fold)                   56.183299
+                      residual_hard_cluster (out-of-fold)    56.234766
+                      residual_only (out-of-fold)            56.252835
+                      residual_soft_moe (out-of-fold)        56.224285
+                      soft_moe (out-of-fold)                 57.074683
+dataset_2  bernoulli  covariate_mice (out-of-fold)            5.278776
+                      hard_cluster (out-of-fold)              5.274085
+                      pooled (out-of-fold)                    5.258249
+                      residual_hard_cluster (out-of-fold)     5.262748
+                      residual_only (out-of-fold)             5.260339
+                      residual_soft_moe (out-of-fold)         5.260777
+                      soft_moe (out-of-fold)                  5.273796
+           gap        covariate_mice (out-of-fold)           42.569593
+                      hard_cluster (out-of-fold)             42.763928
+                      pooled (out-of-fold)                   42.571177
+                      residual_hard_cluster (out-of-fold)    42.256791
+                      residual_only (out-of-fold)            42.272568
+                      residual_soft_moe (out-of-fold)        42.265136
+                      soft_moe (out-of-fold)                 42.741194
+Name: overall, dtype: float64
