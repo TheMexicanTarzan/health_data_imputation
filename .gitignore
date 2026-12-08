@@ -1,6 +1,5 @@
 .venv/
-src/__pycache__/
-.git/
-.gitattributes/
-grid_search.py
-output_grid_search/
+__pycache__/
+results/
+archive/
+draft.tex

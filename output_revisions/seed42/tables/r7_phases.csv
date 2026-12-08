@@ -1,9 +1,0 @@
-phase,arm,participants,days,observed_share
-before randomization,RT-CGM,0,0,
-before randomization,Control,0,0,
-weeks 0-26 (randomized phase),RT-CGM,232,34675,0.6852746735560362
-weeks 0-26 (randomized phase),Control,6,30,0.8197916666666667
-weeks 26-52 (both arms on RT-CGM),RT-CGM,223,24861,0.6609620322325463
-weeks 26-52 (both arms on RT-CGM),Control,211,24262,0.6797966241218549
-after week 52,RT-CGM,112,617,0.5958040698721412
-after week 52,Control,148,1360,0.6273845996732026

@@ -1,9 +1,0 @@
-,observed only,linear interpolation,personalized reconstruction,personalized (7-day blocks),pooled MICE
-CV (%),0.086 (SD nan),0.049 (SD nan),1.009 (SD nan),0.288 (SD nan),0.286 (SD nan)
-"glucodensity contrast, L2 norm (mg/dL)",0.784 (SD nan),0.908 (SD nan),1.578 (SD nan),0.532 (SD nan),0.531 (SD nan)
-mean glucose (mg/dL),0.656 (SD nan),0.590 (SD nan),0.341 (SD nan),0.245 (SD nan),0.241 (SD nan)
-TAR >180 (%),0.337 (SD nan),0.825 (SD nan),0.874 (SD nan),0.441 (SD nan),0.494 (SD nan)
-TAR >250 (%),0.278 (SD nan),0.061 (SD nan),0.243 (SD nan),0.267 (SD nan),0.277 (SD nan)
-TBR <54 (%),0.001 (SD nan),0.128 (SD nan),0.145 (SD nan),0.050 (SD nan),0.050 (SD nan)
-TBR <70 (%),0.043 (SD nan),0.153 (SD nan),0.363 (SD nan),0.083 (SD nan),0.090 (SD nan)
-TIR 70-180 (%),0.380 (SD nan),0.977 (SD nan),1.238 (SD nan),0.524 (SD nan),0.584 (SD nan)

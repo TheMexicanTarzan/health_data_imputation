@@ -1,5 +1,0 @@
-cohort,unit,eligible units (>= 95% observed),participants with >= 1,units per participant (median),units analysed,participants analysed,empirical episode pool,empirical pool median (h),episodes >= 1 h too long for the unit,OU-bridge draws,unit x gap conditions scored,dropped as not routing-eligible
-Dataset 1,day,1095,167,7.0,885,167,2089,2.5,94,20,5289,21
-Dataset 1,week,30,30,1.0,30,30,2152,2.5,31,20,120,0
-Dataset 2,day,20754,314,52.5,1988,314,46601,2.75,7531,20,11629,299
-Dataset 2,week,750,125,3.0,207,125,52760,3.33,1372,20,828,0

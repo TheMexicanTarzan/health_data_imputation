@@ -1,107 +1,51 @@
-"""
-Robustness of the imputation comparison (revision items B and C-ablation).
-
-1. Cell-level error sums (``collect``)
-   ``run_comparison`` is re-run per (dataset, masking scheme, seed) and, for
-   every method, the squared error is summed per participant and per gap band
-   (the bands of ``tab:routing`` / ``fig:rmse_gap``, plus "overall"). Pooled
-   RMSE is sqrt(sum SSE / sum n) over participants, so these sums are all a
-   participant-level bootstrap needs: a replicate reweights participants and
-   recomputes the ratio. Paired differences reuse the same weights for both
-   methods. ``PRIMARY_SEED`` (0) is the configuration the bootstrap tables,
-   TWI and the train/test split use; the draft's own tables were run at seed 42.
-
-2. Bootstrap tables (``bootstrap_tables``)
-   B = 200 participant-level resamples (``glucometrics.DEFAULT_B``): RMSE and 95% CI per method and band;
-   paired differences against ``residual_only`` and against
-   ``linear_interp``; and the routing contrasts of ``tab:routing`` (hard and
-   soft routing minus no routing, within each family, and the within-family
-   spread).
-
-3. Seed replication (``seed_tables``)
-   The same runs at ten seeds. The seed drives the masking, the GMM, the
-   chained equations and the cross-fitting folds -- everything stochastic in
-   the protocol -- so the between-seed spread is the protocol's own Monte
-   Carlo error, which the draft's 0.02-0.06 mg/dL rankings need to clear.
-
-4. Participant-level train/test split (``train_test``)
-   Five folds of participants, every imputer of the paper except
-   interpolation (which pools nothing) and TWI. Everything estimated across
-   participants is fitted on four folds and applied to the fifth: the
-   residual pipeline's pooled quantities (covariate regressions, registered
-   template, decay-length donor pool, cohort medians, via ``fit_index``), the
-   GMM routing (scaler and mixture), the per-cluster residual experts, and
-   every chained-equations fit (pooled, covariate-augmented, per cluster),
-   which transforms the held-out rows. Out-of-fold RMSE is compared with the
-   in-sample RMSE on the same masked cells.
-
-5. The ablation sentence (``ablation_check``)
-   Reproduces the draft's "surface plus local seed alone reaches 57.9 ... 66.4"
-   against the current pipeline (see the function's docstring).
-
-    python -m src.robustness collect --seeds 0 1 2 3 4 5 6 7 8 9
-    python -m src.robustness twi --seeds 0
-    python -m src.robustness traintest
-    python -m src.robustness ablation
-"""
+"""Masking seeds, TWI, participant train/test split, ablation and bootstrap tables."""
 
 from __future__ import annotations
 
-import argparse
-import json
 import time
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
-from src.cgm_imputation_comparison import (
-    _sample_real_gap_lengths,
-    _twi_single_curve_quiet,
-    combine_hard_cluster,
-    combine_soft_moe,
-    extract_patient_window,
-    extract_routing_features,
-    fit_cluster_imputers,
-    fit_cluster_residual_contexts,
-    get_cluster_candidates,
-    get_residual_candidates,
-    impute_pooled,
-    masked_run_length_map,
-    mask_observed_fraction,
-    run_comparison,
-)
-from src.experiment_2_pipeline import DATASET_LOADERS, _quiet
-from src.feature_engineering import GAP_BANDS
-from src.glucometrics import DEFAULT_B, cluster_weights, weighted_rmse_ci
-from src.residual_imputation import (
-    combine_local_and_model,
-    make_imputer,
-    prepare_residual_space,
-    restore,
-)
+from src.data import DATASET_LOADERS, _quiet
+from src.features import GAP_BANDS
+from src.imputers import (_sample_real_gap_lengths, _twi_single_curve_quiet, combine_hard_cluster,
+                          combine_soft_moe, extract_patient_window, extract_routing_features,
+                          fit_cluster_imputers, fit_cluster_residual_contexts,
+                          get_cluster_candidates, get_residual_candidates, impute_pooled,
+                          masked_run_length_map, mask_observed_fraction, run_comparison)
+from src.metrics import DEFAULT_B, cluster_weights, weighted_rmse_ci
+from src.paths import RESULTS, ROBUSTNESS
+from src.residual import (combine_local_and_model, make_imputer, prepare_residual_space,
+                          restore)
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-OUT_DIR = REPO_ROOT / "output_revisions" / "robustness"
-# The run whose masks are kept for TWI and the train/test split, and whose error
-# sums the bootstrap tables are built from.
+
+OUT_DIR = ROBUSTNESS
+
+
 PRIMARY_SEED = 0
+
+
 DATASETS = ("dataset_1", "dataset_2")
+
+
 SCHEMES = ("bernoulli", "gap")
+
+
 BAND_LABELS = [label for _, label in GAP_BANDS]
+
+
 METHOD_ORDER = ["linear_interp", "twi", "pooled", "hard_cluster", "soft_moe", "covariate_mice",
                 "residual_only", "residual_hard_cluster", "residual_soft_moe"]
+
+
 FAMILIES = {"MICE step": ["pooled", "hard_cluster", "soft_moe"],
             "residual pipeline": ["residual_only", "residual_hard_cluster", "residual_soft_moe"]}
 
 
-# ---------------------------------------------------------------------------
-# 1. Cell-level error sums
-# ---------------------------------------------------------------------------
-
 def error_sums(window: pd.DataFrame, mask: pd.DataFrame, results: dict,
                minutes_per_step: float = 5.0) -> pd.DataFrame:
-    """Long frame: method, PtID, band, sse, n -- the same cells `rmse_by_gap_length` scores."""
+    """Squared error and count per participant, method and band."""
     run_len = masked_run_length_map(mask)
     rows = []
     for name, imputed in results.items():
@@ -130,7 +74,7 @@ def _load(dataset):
 
 
 def collect(seeds, datasets=DATASETS, schemes=SCHEMES) -> None:
-    """Run the comparison per (dataset, scheme, seed) and write error sums; resumable."""
+    """Run the comparison per dataset, scheme and seed; finished runs are skipped."""
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for ds in datasets:
         df, cov, pool = _load(ds)
@@ -159,14 +103,7 @@ def collect(seeds, datasets=DATASETS, schemes=SCHEMES) -> None:
 
 
 def twi(seeds=(PRIMARY_SEED,), datasets=DATASETS, schemes=SCHEMES, n_jobs: int = 3) -> None:
-    """
-    TWI on the stored primary-seed masks, with a bounded worker count.
-
-    ``run_twi_on_existing`` fans out to every core, and each loky worker
-    imports the full imputation stack (torch, POT); this runs the same
-    per-curve routine with `n_jobs` workers so it fits in memory alongside
-    the other jobs.
-    """
+    """TWI on the seed-0 masks."""
     from joblib import Parallel, delayed
 
     for ds in datasets:
@@ -197,10 +134,6 @@ def load_sums(dataset, scheme, seed, with_twi=True) -> pd.DataFrame:
     return s
 
 
-# ---------------------------------------------------------------------------
-# 2. Bootstrap tables
-# ---------------------------------------------------------------------------
-
 def _pivot(sums: pd.DataFrame, band: str):
     sub = sums[sums["band"] == band]
     sse = sub.pivot_table(index="PtID", columns="method", values="sse", aggfunc="sum")
@@ -209,7 +142,7 @@ def _pivot(sums: pd.DataFrame, band: str):
 
 
 def bootstrap_tables(dataset, scheme, seed=PRIMARY_SEED, B=DEFAULT_B, boot_seed=0) -> dict:
-    """RMSE, paired differences and routing contrasts with participant-bootstrap CIs."""
+    """RMSE and paired differences with participant-bootstrap intervals."""
     sums = load_sums(dataset, scheme, seed)
     pts = np.sort(sums["PtID"].unique())
     W = cluster_weights(len(pts), B=B, seed=boot_seed)
@@ -256,12 +189,8 @@ def bootstrap_tables(dataset, scheme, seed=PRIMARY_SEED, B=DEFAULT_B, boot_seed=
             "routing": pd.DataFrame(route_rows), "meta": meta}
 
 
-# ---------------------------------------------------------------------------
-# 3. Seed replication
-# ---------------------------------------------------------------------------
-
 def seed_tables(dataset, scheme, seeds) -> dict:
-    """Per-seed pooled RMSE per method and band, and its between-seed summary."""
+    """Pooled RMSE per seed, method and band."""
     rows = []
     for s in seeds:
         p = OUT_DIR / f"sums_{dataset}_{scheme}_seed{s}.csv.gz"
@@ -297,10 +226,6 @@ def seed_tables(dataset, scheme, seeds) -> dict:
             "best_overall_counts": best}
 
 
-# ---------------------------------------------------------------------------
-# 4. Participant-level train/test split
-# ---------------------------------------------------------------------------
-
 def _pooled_out_of_sample(ctx: dict, train, test, seed: int) -> pd.DataFrame:
     """Pooled MICE on the residual: fit on training rows, transform held-out rows."""
     R, S = ctx["residual"], ctx["seed"]
@@ -316,7 +241,7 @@ def _pooled_out_of_sample(ctx: dict, train, test, seed: int) -> pd.DataFrame:
 
 def _covariate_out_of_sample(ctx: dict, cov: pd.DataFrame, train, test,
                              seed: int) -> pd.DataFrame:
-    """``covariate_mice`` out of sample: [residual | covariates], fit on train."""
+    """covariate_mice out of sample: [residual | covariates], fit on train."""
     R, S = ctx["residual"], ctx["seed"]
     aug = pd.concat([R, cov.reindex(R.index)], axis=1)
     seed_aug = pd.concat([S.reindex(R.index), cov.reindex(R.index)], axis=1)
@@ -331,10 +256,7 @@ def _covariate_out_of_sample(ctx: dict, cov: pd.DataFrame, train, test,
 
 
 def _routing_out_of_sample(features: pd.DataFrame, train, k: int, seed: int):
-    """
-    ``fit_gmm_routing`` with its scaler and mixture fitted on the training
-    rows only, then applied to every row: (hard labels, responsibilities).
-    """
+    """Mixture routing fitted on the training rows."""
     from sklearn.mixture import GaussianMixture
     from sklearn.preprocessing import StandardScaler
 
@@ -354,7 +276,7 @@ OOF_METHODS = ("pooled", "hard_cluster", "soft_moe", "covariate_mice", "residual
 
 
 def _fold_predictions(Wm, cov, dyn, train, test, seed: int, k: int = 2) -> dict:
-    """Every pooling imputer, fitted on `train`, predicting `test`."""
+    """Every pooling imputer fitted on the training rows, predicting the held-out rows."""
     labels, resp = _routing_out_of_sample(dyn, train, k, seed)
     ctx = prepare_residual_space(Wm, cov, dyn, seed=seed, fit_index=train)
 
@@ -407,48 +329,26 @@ def train_test(datasets=DATASETS, schemes=SCHEMES, n_folds: int = 5,
     return out
 
 
-# ---------------------------------------------------------------------------
-# 5. The ablation sentence
-# ---------------------------------------------------------------------------
-
-def _nearest_distance_seed(residual: pd.DataFrame, L: np.ndarray) -> pd.DataFrame:
-    """
-    The seed as ``build_residual_seed``'s docstring still describes it:
-    seed(i, t) = exp(-d(i, t) / L_i) * interp_i(t), with d the distance to the
-    *nearest* observed cell and interp_i linear interpolation of the residual
-    (flat beyond the record's ends). `_local_blup` replaced this with the
-    two-anchor predictor; this reconstructs the earlier form for comparison.
-    """
-    R = residual.to_numpy(float)
-    x = np.arange(R.shape[1])
-    out = np.zeros_like(R)
-    for i in range(len(R)):
-        ok = np.isfinite(R[i])
-        if not ok.any():
-            continue
-        idx = np.flatnonzero(ok)
-        interp = np.interp(x, idx, R[i, ok])
-        pos = np.searchsorted(idx, x)
-        left = np.where(pos > 0, x - idx[np.clip(pos - 1, 0, len(idx) - 1)], np.inf)
-        right = np.where(pos < len(idx), idx[np.clip(pos, 0, len(idx) - 1)] - x, np.inf)
-        d = np.minimum(left, right)
-        out[i] = np.where(ok, R[i], np.exp(-d / L[i]) * interp)
-    return pd.DataFrame(out, index=residual.index, columns=residual.columns)
+def ablation_raw(datasets=DATASETS, schemes=SCHEMES) -> None:
+    """The chained-equations variants on raw mg/dL: same masks, routing and participants."""
+    for ds in datasets:
+        df, cov, pool = _load(ds)
+        for scheme in schemes:
+            path = OUT_DIR / f"sums_raw_{ds}_{scheme}_seed{PRIMARY_SEED}.csv.gz"
+            if path.exists():
+                continue
+            t0 = time.perf_counter()
+            with _quiet():
+                res = run_comparison(df, covariates=cov, mask_scheme=scheme, mask_frac=0.2,
+                                     seed=PRIMARY_SEED, gap_length_pool=pool,
+                                     residual_space=False)
+            error_sums(res["window"], res["mask"], res["results"]).to_csv(path, index=False)
+            print(f"  raw-scale {ds} {scheme} ({time.perf_counter() - t0:.0f}s)", flush=True)
 
 
-def ablation_check(seed: int = PRIMARY_SEED) -> pd.DataFrame:
-    """
-    Dataset 1, both schemes, one seed: the four quantities the ablation
-    paragraph quotes, under the current code and under the nearest-distance
-    seed the docstrings still describe.
-
-    - surface + seed alone, current two-anchor seed (= ``residual_only``)
-    - surface + seed alone, nearest-distance seed
-    - pooled MICE on the residual, *ungated* (no ``combine_local_and_model``),
-      initialised from each seed
-    - pooled MICE on the residual, gated (= the paper's ``pooled``)
-    """
-    df, cov, pool = _load("dataset_1")
+def ablation_ungated(dataset: str, seed: int = PRIMARY_SEED) -> pd.DataFrame:
+    """PR alone against chained equations run on top of it, without and with the 1-c gate."""
+    df, cov, pool = _load(dataset)
     rows = []
     for scheme in SCHEMES:
         with _quiet():
@@ -458,47 +358,59 @@ def ablation_check(seed: int = PRIMARY_SEED) -> pd.DataFrame:
             dyn = extract_routing_features(wm)
             wmr = wm.loc[dyn.index]
             ctx = prepare_residual_space(wmr, cov.reindex(wmr.index), dyn, seed=seed)
-        L = ctx["seed_parts"]["decay_length"].to_numpy(float)
-        old_seed = _nearest_distance_seed(ctx["residual"], L)
-        with _quiet():
-            mice_new = impute_pooled(ctx["residual"], seed=ctx["seed"], random_state=seed)
-            mice_old = impute_pooled(ctx["residual"], seed=old_seed, random_state=seed)
-        cand = {
-            "surface + two-anchor seed (residual_only)": restore(ctx["seed"], ctx),
-            "surface + nearest-distance seed": restore(old_seed, ctx),
-            "ungated MICE on two-anchor seed": restore(mice_new, ctx),
-            "ungated MICE on nearest-distance seed": restore(mice_old, ctx),
-            "gated MICE on two-anchor seed (pooled)":
-                restore(combine_local_and_model(mice_new, ctx), ctx),
-        }
+            mice = impute_pooled(ctx["residual"], seed=ctx["seed"], random_state=seed)
+        cand = {"PR": restore(ctx["seed"], ctx),
+                "PR+CE, ungated": restore(mice, ctx),
+                "PR+CE": restore(combine_local_and_model(mice, ctx), ctx)}
         s = error_sums(window, mask, cand)
         o = s[s["band"] == "overall"].groupby("method")[["sse", "n"]].sum()
         for m, r in o.iterrows():
             rows.append({"scheme": scheme, "variant": m, "rmse": float(np.sqrt(r.sse / r.n)),
                          "cells": int(r.n)})
     out = pd.DataFrame(rows)
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    out.to_csv(OUT_DIR / "ablation_check.csv", index=False)
+    out.to_csv(RESULTS / f"ablation_ungated_{dataset}.csv", index=False)
     return out
 
 
-def main(argv=None):
-    p = argparse.ArgumentParser(description="Robustness of the imputation comparison")
-    p.add_argument("task", choices=("collect", "twi", "traintest", "ablation"))
-    p.add_argument("--seeds", type=int, nargs="+", default=[PRIMARY_SEED])
-    p.add_argument("--datasets", nargs="+", default=list(DATASETS))
-    p.add_argument("--n-jobs", type=int, default=3)
-    a = p.parse_args(argv)
-    if a.task == "collect":
-        collect(a.seeds, a.datasets)
-    elif a.task == "twi":
-        twi(a.seeds, a.datasets, n_jobs=a.n_jobs)
-    elif a.task == "traintest":
-        print(train_test(a.datasets).groupby(["dataset", "scheme", "method", "band"])[["sse", "n"]]
-              .sum().pipe(lambda g: np.sqrt(g["sse"] / g["n"])).unstack("band")["overall"])
-    else:
-        print(ablation_check())
+TWI_CHECK_REGS = (0.1, 1.0, 5.0)
+TWI_CHECK_PARTICIPANTS = 20
 
 
-if __name__ == "__main__":
-    main()
+def twi_standardised(dataset: str, n_jobs: int = 3, n_participants: int = TWI_CHECK_PARTICIPANTS,
+                     seed: int = PRIMARY_SEED) -> pd.DataFrame:
+    """TWI on raw and on standardised values, against interpolation."""
+    from joblib import Parallel, delayed
+
+    run = pd.read_pickle(OUT_DIR / f"run_{dataset}_bernoulli_seed{seed}.pkl")
+    ids = sorted(run["eligible"])[:n_participants]
+    Wm, truth, mask = (run[k].loc[ids] for k in ("window_masked", "window", "mask"))
+    interp = Wm.apply(lambda r: pd.Series(np.interp(np.arange(len(r)), np.flatnonzero(r.notna()),
+                                                    r.dropna()), index=r.index), axis=1)
+    m = mask.to_numpy()
+
+    def rmse(pred):
+        return float(np.sqrt(np.mean((truth.to_numpy(float)[m] - np.asarray(pred)[m]) ** 2)))
+
+    rows = [{"variant": "linear interpolation", "reg": np.nan, "rmse": rmse(interp),
+             "seconds": 0.0, "share_with_solver_warnings": np.nan}]
+    for label, standardise, reg in [("TWI, raw mg/dL", False, 0.1)] + \
+            [("TWI, standardised", True, r) for r in TWI_CHECK_REGS]:
+        X = Wm.to_numpy(float)
+        mu, sd = np.nanmean(X, axis=1, keepdims=True), np.nanstd(X, axis=1, ddof=1, keepdims=True)
+        sd = np.where((sd == 0) | ~np.isfinite(sd), 1.0, sd)
+        Z = (X - mu) / sd if standardise else X
+        t0 = time.perf_counter()
+        out = Parallel(n_jobs=n_jobs, backend="loky")(
+            delayed(_twi_single_curve_quiet)(z, p=5, n1=None, reg=reg, tol=1e-4, max_iter=100)
+            for z in Z)
+        filled = np.array([o[0] for o in out])
+        filled = filled * sd + mu if standardise else filled
+        rows.append({"variant": label, "reg": reg, "rmse": rmse(filled),
+                     "seconds": time.perf_counter() - t0,
+                     "share_with_solver_warnings": float(np.mean([o[1] for o in out]))})
+    out = pd.DataFrame(rows)
+    out["rmse_ratio_to_interpolation"] = out["rmse"] / out.loc[0, "rmse"]
+    base = out.loc[out["variant"] == "TWI, raw mg/dL", "seconds"].iloc[0]
+    out["time_ratio_to_raw_twi"] = out["seconds"] / base
+    out.to_csv(RESULTS / f"twi_standardised_{dataset}.csv", index=False)
+    return out

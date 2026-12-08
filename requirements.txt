@@ -1,5 +1,4 @@
-# Python 3.12.7 (CPython, Windows 11, 64-bit). Versions are those of the .venv
-# every result in the paper and in revisions.ipynb was produced with.
+# Python 3.12. These versions produced the results in the paper.
 numpy==2.2.6
 pandas==3.0.3
 scipy==1.18.0
@@ -7,16 +6,5 @@ scikit-learn==1.9.0
 statsmodels==0.14.6
 PyWavelets==1.9.0
 matplotlib==3.11.0
-umap-learn==0.5.12
-numba==0.66.0
 joblib==1.5.3
-# Simulation screening only (src/imputation.py): Hyperimpute, HAPC and TWI
 POT==0.9.6.post1
-hyperimpute==0.1.17
-hapc==2.3.1
-torch==2.12.1
-tensorflow==2.21.0
-# Notebooks
-ipykernel==7.3.0
-jupyterlab==4.6.0
-nbconvert==7.17.1
